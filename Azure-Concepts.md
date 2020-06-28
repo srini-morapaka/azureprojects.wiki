@@ -1,4 +1,4 @@
-Most popular azure services offered by microsoft - traing by IntelliPaat
+Most popular azure services offered by microsoft - training by IntelliPaat
 
 1. Virtual Machines
 2. Blob
